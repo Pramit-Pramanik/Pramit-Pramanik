@@ -1,27 +1,18 @@
 # Pramit Pramanik
 
-![Pramit Pramanik, engineering student](assets/profile-header.svg)
+I’m an engineering student building software for practical problems, from web interfaces to backend APIs and databases.
 
-I’m an engineering student building software for practical problems. My projects cover web interfaces, backend APIs, and databases.
+## GitHub contributions
+
+[![GitHub activity from January 1 to December 18, 2026: 53 contributions across 9 active days, shown as a daily heatmap and monthly totals.](assets/contributions-2026.svg)](https://github.com/Pramit-Pramanik#js-contribution-activity)
+
+Snapshot from GitHub on December 18, 2026. [View the live GitHub contribution history →](https://github.com/Pramit-Pramanik#js-contribution-activity)
 
 ## Projects
 
-![Project areas: shared expenses, market queues, and flight reservations](assets/project-overview.svg)
-
-### [Split Table](https://github.com/Pramit-Pramanik/split-table)
-
-Split expenses item by item based on who paid and who shared the cost.  
-React · TypeScript · Fastify · MySQL · [Live demo](https://pramit-pramanik.github.io/split-table/)
-
-### [MandiQ / Farmer Portal](https://github.com/Pramit-Pramanik/Farmer_Portal)
-
-Team prototype for organizing queues at agricultural markets.  
-AgriTech · Team prototype
-
-### [Flight Reservation Management](https://github.com/Pramit-Pramanik/Flight-Reservation-Management)
-
-A flight reservation project built around a Python application and a MySQL database.  
-Python · MySQL
+- **[Split Table](https://github.com/Pramit-Pramanik/split-table):** Split expenses by who paid and who shared each item. [Live demo](https://pramit-pramanik.github.io/split-table/)
+- **[MandiQ / Farmer Portal](https://github.com/Pramit-Pramanik/Farmer_Portal):** Team prototype for organizing queues at agricultural markets.
+- **[Flight Reservation Management](https://github.com/Pramit-Pramanik/Flight-Reservation-Management):** A flight reservation project built with Python and MySQL.
 
 ## Tools used in these projects
 
