@@ -1,0 +1,40 @@
+name: Refresh contribution graphics
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/refresh-profile.yml
+      - scripts/render_activity.py
+
+permissions: {}
+concurrency:
+  group: refresh-profile-metrics
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - name: Rebuild charts from public GitHub activity
+        run: python3 scripts/render_activity.py --output "$RUNNER_TEMP/profile-graphics"
+      - name: Update only the generated branch
+        run: |
+          set -euo pipefail
+          git fetch origin refs/heads/profile-metrics:refs/remotes/origin/profile-metrics
+          git worktree add --detach "$RUNNER_TEMP/profile-metrics" refs/remotes/origin/profile-metrics
+          cp "$RUNNER_TEMP/profile-graphics"/activity-*.svg "$RUNNER_TEMP/profile-metrics/"
+          cd "$RUNNER_TEMP/profile-metrics"
+          git add -- activity-wide.svg activity-wide-dark.svg activity-small.svg activity-small-dark.svg
+          if git diff --cached --quiet; then
+            echo "Current chart already matches GitHub."
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh public contribution graphics'
+          git push origin HEAD:refs/heads/profile-metrics

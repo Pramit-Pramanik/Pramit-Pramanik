@@ -1,26 +1,28 @@
 # Pramit Pramanik
 
-Engineering student building web apps, APIs, and databases.
+I’m an engineering student who likes building software around problems people actually run into. I’m drawn to the whole path from a screen someone can use to the API and data behind it.
 
 ## Contributions
 
-**53 contributions across 9 active days** · Jan 1 to Dec 18, 2026
-
 <a href="https://github.com/users/Pramit-Pramanik/contributions">
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/activity-small-dark.svg" />
-  <source media="(max-width: 640px)" srcset="assets/activity-small.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-wide-dark.svg" />
-  <img alt="2026 calendar: 1 contribution in March, 31 in September, and 21 in December through the 18th. All other months had zero." src="assets/activity-wide.svg" />
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pramit-Pramanik/Pramit-Pramanik/profile-metrics/activity-small-dark.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Pramit-Pramanik/Pramit-Pramanik/profile-metrics/activity-small.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pramit-Pramanik/Pramit-Pramanik/profile-metrics/activity-wide-dark.svg" />
+  <img alt="Daily GitHub activity arranged by month, with contribution totals and an update date. Open the live calendar for accessible day-by-day counts." src="https://raw.githubusercontent.com/Pramit-Pramanik/Pramit-Pramanik/profile-metrics/activity-wide.svg" />
 </picture>
 </a>
 
-Each square is a day; the number beside each month is its total. [Open GitHub’s live calendar →](https://github.com/users/Pramit-Pramanik/contributions)
+Each square represents a day, and the number next to each month is its total. [Live GitHub calendar](https://github.com/users/Pramit-Pramanik/contributions) · [Daily refresh status](https://github.com/Pramit-Pramanik/Pramit-Pramanik/actions/workflows/refresh-profile.yml)
 
 ## Projects
 
-- [Split Table](https://github.com/Pramit-Pramanik/split-table): An item-by-item expense splitter. [Live demo](https://pramit-pramanik.github.io/split-table/)
-- [MandiQ](https://github.com/Pramit-Pramanik/Farmer_Portal): Team prototype for organizing queues at agricultural markets.
-- [Flight Reservation Management](https://github.com/Pramit-Pramanik/Flight-Reservation-Management): A Python and MySQL reservation project.
+**[Split Table](https://github.com/Pramit-Pramanik/split-table)** records who paid for each item and who shared it, then works out the repayments in exact paise. [Try it in your browser](https://pramit-pramanik.github.io/split-table/)
 
-**Tools used in these projects:** TypeScript, React, Vite, Node.js, Fastify, Python, MySQL, Docker, and GitHub Actions.
+**[MandiQ / Farmer Portal](https://github.com/Pramit-Pramanik/Farmer_Portal)** is a team prototype for organizing queues at agricultural markets.
+
+**[Flight Reservation Management](https://github.com/Pramit-Pramanik/Flight-Reservation-Management)** is a Python project that uses MySQL to store reservation data.
+
+## Tools I’ve used
+
+![Web: TypeScript, React and Vite. Backend and data: Node.js, Fastify, Python and MySQL. Build and testing: Docker and GitHub Actions.](assets/project-toolkit.svg)
