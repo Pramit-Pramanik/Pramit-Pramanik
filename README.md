@@ -15,13 +15,15 @@ I’m an engineering student who builds practical software projects.
 
 Each square represents a day, and the number next to each month is its total. [Live GitHub calendar](https://github.com/users/Pramit-Pramanik/contributions) · [Daily refresh status](https://github.com/Pramit-Pramanik/Pramit-Pramanik/actions/workflows/refresh-profile.yml)
 
-## Projects
+## Top projects
 
-**[Split Table](https://github.com/Pramit-Pramanik/split-table)** records who paid for each item and who shared it, then works out the repayments in exact paise. [Try it in your browser](https://pramit-pramanik.github.io/split-table/)
+| Project | What it does | Demo |
+| :--- | :--- | :--- |
+| [Split Table](https://github.com/Pramit-Pramanik/split-table) | Splits shared expenses by item and calculates repayments in exact paise. | [Try it](https://pramit-pramanik.github.io/split-table/) |
+| [MandiQ / Farmer Portal](https://github.com/Pramit-Pramanik/Farmer_Portal) | Team prototype for organizing queues at agricultural markets. | |
+| [Flight Reservation Management](https://github.com/Pramit-Pramanik/Flight-Reservation-Management) | A Python and MySQL project for managing flight reservations. | |
 
-**[MandiQ / Farmer Portal](https://github.com/Pramit-Pramanik/Farmer_Portal)** is a team prototype for organizing queues at agricultural markets.
-
-**[Flight Reservation Management](https://github.com/Pramit-Pramanik/Flight-Reservation-Management)** is a Python project that uses MySQL to store reservation data.
+*Many more to come.*
 
 ## Tools I’ve used
 
