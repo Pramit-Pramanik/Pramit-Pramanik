@@ -1,6 +1,8 @@
-# Pramit Pramanik
+# Pramit Pramanik / Build notes
 
-I’m an engineering student who likes building software around problems people actually run into. I’m drawn to the whole path from a screen someone can use to the API and data behind it.
+**Everyday problems make good engineering briefs.**
+
+I’m an engineering student. A shared bill and a market queue look nothing alike, but both start with the same question for me: what does the software need to get right?
 
 ## Contributions
 
