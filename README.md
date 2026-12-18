@@ -1,21 +1,27 @@
 # Pramit Pramanik
 
-![Pramit Pramanik. Engineering student. Projects built around everyday problems.](assets/profile-header.svg)
+![Pramit Pramanik, engineering student](assets/profile-header.svg)
 
-I build and document software around practical problems, from splitting a group bill to organizing queues at agricultural markets.
+I’m an engineering student building software for practical problems. My projects cover web interfaces, backend APIs, and databases.
 
-## In the spotlight: Split Table
+## Projects
 
-[![A worked Split Table example: Asha receives ₹450, Dev pays ₹195, and Noor pays ₹255 on a ₹960 bill.](assets/split-table-example.svg)](https://pramit-pramanik.github.io/split-table/)
+![Project areas: shared expenses, market queues, and flight reservations](assets/project-overview.svg)
 
-Split a bill by **what each person actually shared**. Record who paid for each item, including items with multiple payers, and see who should repay whom. The public demo saves in your browser; the local app uses Fastify and MySQL.
+### [Split Table](https://github.com/Pramit-Pramanik/split-table)
 
-**[Try the live demo](https://pramit-pramanik.github.io/split-table/)** · [View source and setup](https://github.com/Pramit-Pramanik/split-table)
+Split expenses item by item based on who paid and who shared the cost.  
+React · TypeScript · Fastify · MySQL · [Live demo](https://pramit-pramanik.github.io/split-table/)
 
-## Also on this GitHub
+### [MandiQ / Farmer Portal](https://github.com/Pramit-Pramanik/Farmer_Portal)
 
-- **[MandiQ / Farmer Portal](https://github.com/Pramit-Pramanik/Farmer_Portal)** · Team prototype for organizing queues at agricultural markets.
-- **[Flight Reservation Management](https://github.com/Pramit-Pramanik/Flight-Reservation-Management)** · Flight reservation project built with Python and MySQL.
+Team prototype for organizing queues at agricultural markets.  
+AgriTech · Team prototype
+
+### [Flight Reservation Management](https://github.com/Pramit-Pramanik/Flight-Reservation-Management)
+
+A flight reservation project built around a Python application and a MySQL database.  
+Python · MySQL
 
 ## Tools used in these projects
 
