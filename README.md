@@ -1,8 +1,6 @@
-# Pramit Pramanik / Build notes
+# ![Pramit Pramanik](assets/name-plate.svg)
 
-**Everyday problems make good engineering briefs.**
-
-I’m an engineering student. A shared bill and a market queue look nothing alike, but both start with the same question for me: what does the software need to get right?
+I’m an engineering student who builds practical software projects.
 
 ## Contributions
 
