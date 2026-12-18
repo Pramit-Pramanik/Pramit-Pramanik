@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="218" viewBox="0 0 760 218" role="img" aria-labelledby="title desc"><title id="title">Pramit Pramanik profile header</title><desc id="desc">Name and engineering student introduction with decorative connections, not a data chart.</desc>
+<rect x="1" y="1" width="758" height="216" rx="17" fill="#121827" stroke="#334365" stroke-width="2"/>
+<path d="M33 36h34" stroke="#A9EBD1" stroke-width="4" stroke-linecap="round"/>
+<text x="34" y="84" fill="#F4F4FB" font-family="Arial, Helvetica, sans-serif" font-size="47" font-weight="700" letter-spacing="0">Pramit</text><text x="34" y="134" fill="#F4F4FB" font-family="Arial, Helvetica, sans-serif" font-size="47" font-weight="700" letter-spacing="0">Pramanik</text>
+<text x="36" y="176" fill="#C4CDE1" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" letter-spacing="0">Engineering student</text>
+<g fill="none">
+<rect x="460" y="26" width="271" height="166" rx="12" stroke="#3A4A6F"/>
+<path d="M474 70h241m-241 39h241m-241 39h241m-202-105v133m42-133v133m42-133v133m42-133v133m42-133v133" stroke="#253451"/>
+<path d="M488 147h66l44-58h83" stroke="#78DAB8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M488 111h52l32 36h65l46-60h21" stroke="#B4A4FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g fill="#121827" stroke-width="3"><circle cx="488" cy="147" r="5" stroke="#78DAB8"/><circle cx="598" cy="89" r="5" stroke="#78DAB8"/><circle cx="681" cy="89" r="5" stroke="#78DAB8"/><circle cx="488" cy="111" r="5" stroke="#B4A4FF"/><circle cx="637" cy="147" r="5" stroke="#B4A4FF"/><circle cx="704" cy="87" r="5" stroke="#B4A4FF"/></g>
+</svg>

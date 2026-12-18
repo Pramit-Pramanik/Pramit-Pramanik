@@ -1,26 +1,22 @@
-# Hi, I'm Pramit Pramanik
+# Pramit Pramanik
 
-I'm an engineering student. I use this space to build and document small software projects around practical problems.
+![Pramit Pramanik. Engineering student. Projects built around everyday problems.](assets/profile-header.svg)
 
-## Featured project
+I build and document software around practical problems, from splitting a group bill to organizing queues at agricultural markets.
 
-### [Split Table](https://github.com/Pramit-Pramanik/split-table)
+## In the spotlight: Split Table
 
-**Split a bill by what everyone actually shared.** If you skipped the milkshakes, you shouldn't have to pay for them.
+[![A worked Split Table example: Asha receives ₹450, Dev pays ₹195, and Noor pays ₹255 on a ₹960 bill.](assets/split-table-example.svg)](https://pramit-pramanik.github.io/split-table/)
 
-- Record who paid for each item, including items paid for by more than one person.
-- Choose who shares each item. The app suggests who should repay whom and calculates in whole paise so the totals add up.
-- The public demo saves in your browser. The local full-stack version uses Fastify and MySQL.
+Split a bill by **what each person actually shared**. Record who paid for each item, including items with multiple payers, and see who should repay whom. The public demo saves in your browser; the local app uses Fastify and MySQL.
 
-**[Try the live demo](https://pramit-pramanik.github.io/split-table/)** · [Browse the source](https://github.com/Pramit-Pramanik/split-table)
+**[Try the live demo](https://pramit-pramanik.github.io/split-table/)** · [View source and setup](https://github.com/Pramit-Pramanik/split-table)
 
-## Other projects
+## Also on this GitHub
 
-- **[MandiQ / Farmer Portal](https://github.com/Pramit-Pramanik/Farmer_Portal)** — a team prototype for organizing queues at agricultural markets.
-- **[Flight Reservation Management](https://github.com/Pramit-Pramanik/Flight-Reservation-Management)** — a flight reservation project written in Python with MySQL.
+- **[MandiQ / Farmer Portal](https://github.com/Pramit-Pramanik/Farmer_Portal)** · Team prototype for organizing queues at agricultural markets.
+- **[Flight Reservation Management](https://github.com/Pramit-Pramanik/Flight-Reservation-Management)** · Flight reservation project built with Python and MySQL.
 
-## Tools I've used in these projects
+## Tools used in these projects
 
-**Web:** TypeScript, React, Vite  
-**Backend and data:** Node.js, Fastify, Python, MySQL  
-**Build and testing:** Docker, GitHub Actions
+![Web: TypeScript, React, Vite. Backend and data: Node.js, Fastify, Python, MySQL. Build and testing: Docker, GitHub Actions.](assets/project-toolkit.svg)
