@@ -1,19 +1,26 @@
 # Pramit Pramanik
 
-I’m an engineering student building software for practical problems, from web interfaces to backend APIs and databases.
+Engineering student building web apps, APIs, and databases.
 
-## GitHub contributions
+## Contributions
 
-[![GitHub activity from January 1 to December 18, 2026: 53 contributions across 9 active days, shown as a daily heatmap and monthly totals.](assets/contributions-2026.svg)](https://github.com/users/Pramit-Pramanik/contributions)
+**53 contributions across 9 active days** · Jan 1 to Dec 18, 2026
 
-Snapshot from GitHub on December 18, 2026. [View the live GitHub contribution history →](https://github.com/users/Pramit-Pramanik/contributions)
+<a href="https://github.com/users/Pramit-Pramanik/contributions">
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/activity-small-dark.svg" />
+  <source media="(max-width: 640px)" srcset="assets/activity-small.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-wide-dark.svg" />
+  <img alt="2026 calendar: 1 contribution in March, 31 in September, and 21 in December through the 18th. All other months had zero." src="assets/activity-wide.svg" />
+</picture>
+</a>
+
+Each square is a day; the number beside each month is its total. [Open GitHub’s live calendar →](https://github.com/users/Pramit-Pramanik/contributions)
 
 ## Projects
 
-- **[Split Table](https://github.com/Pramit-Pramanik/split-table):** Split expenses by who paid and who shared each item. [Live demo](https://pramit-pramanik.github.io/split-table/)
-- **[MandiQ / Farmer Portal](https://github.com/Pramit-Pramanik/Farmer_Portal):** Team prototype for organizing queues at agricultural markets.
-- **[Flight Reservation Management](https://github.com/Pramit-Pramanik/Flight-Reservation-Management):** A flight reservation project built with Python and MySQL.
+- [Split Table](https://github.com/Pramit-Pramanik/split-table): An item-by-item expense splitter. [Live demo](https://pramit-pramanik.github.io/split-table/)
+- [MandiQ](https://github.com/Pramit-Pramanik/Farmer_Portal): Team prototype for organizing queues at agricultural markets.
+- [Flight Reservation Management](https://github.com/Pramit-Pramanik/Flight-Reservation-Management): A Python and MySQL reservation project.
 
-## Tools used in these projects
-
-![Web: TypeScript, React, Vite. Backend and data: Node.js, Fastify, Python, MySQL. Build and testing: Docker, GitHub Actions.](assets/project-toolkit.svg)
+**Tools used in these projects:** TypeScript, React, Vite, Node.js, Fastify, Python, MySQL, Docker, and GitHub Actions.
