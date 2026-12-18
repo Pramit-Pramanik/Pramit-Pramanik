@@ -4,9 +4,9 @@ I’m an engineering student building software for practical problems, from web 
 
 ## GitHub contributions
 
-[![GitHub activity from January 1 to December 18, 2026: 53 contributions across 9 active days, shown as a daily heatmap and monthly totals.](assets/contributions-2026.svg)](https://github.com/Pramit-Pramanik#js-contribution-activity)
+[![GitHub activity from January 1 to December 18, 2026: 53 contributions across 9 active days, shown as a daily heatmap and monthly totals.](assets/contributions-2026.svg)](https://github.com/users/Pramit-Pramanik/contributions)
 
-Snapshot from GitHub on December 18, 2026. [View the live GitHub contribution history →](https://github.com/Pramit-Pramanik#js-contribution-activity)
+Snapshot from GitHub on December 18, 2026. [View the live GitHub contribution history →](https://github.com/users/Pramit-Pramanik/contributions)
 
 ## Projects
 
