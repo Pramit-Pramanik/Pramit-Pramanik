@@ -28,4 +28,9 @@ Each square represents a day, and the number next to each month is its total. [L
 
 ## Tools I’ve used
 
-![Web: TypeScript, React and Vite. Backend and data: Node.js, Fastify, Python and MySQL. Build and testing: Docker and GitHub Actions.](assets/project-toolkit.svg)
+| Area | Tools |
+| --- | --- |
+| 🟦 Web | HTML · CSS · JavaScript · TypeScript · React · Vite |
+| 🟩 Mobile | Dart · Flutter · Riverpod |
+| 🟨 Backend & data | Node.js · Fastify · Python · Flask · MySQL |
+| 🟪 Build & CI | Docker · GitHub Actions |
