@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="374" height="465" viewBox="0 0 374 465" role="img" aria-labelledby="title desc">
 <title id="title">GitHub contribution activity</title>
-<desc id="desc">57 contributions across 9 active days, 2026-01-01 through 2026-12-18.</desc>
-<text x="8" y="22" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#e6edf3" text-anchor="start">57 contributions · 9 active days</text>
-<text x="8" y="44" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#a8b4c0" text-anchor="start">Jan 2026 to Dec 2026  ·  Updated 18 Dec 2026</text>
+<desc id="desc">354 contributions across 41 active days, 2026-01-01 through 2026-12-19.</desc>
+<text x="8" y="22" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#e6edf3" text-anchor="start">354 contributions · 41 active days</text>
+<text x="8" y="44" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#a8b4c0" text-anchor="start">Jan 2026 to Dec 2026  ·  Updated 19 Dec 2026</text>
 <text x="8" y="72" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start">Jan</text>
 <text x="107" y="71" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#a8b4c0" text-anchor="end">0</text>
 <path d="M8 80h99" stroke="#344554"/>
@@ -29,35 +29,67 @@
 <path d="M260 179h99" stroke="#344554"/>
 <path d="M260 187.0h10v7h-10z M274 187.0h10v7h-10z M288 187.0h10v7h-10z M302 187.0h10v7h-10z M316 187.0h10v7h-10z M330 187.0h10v7h-10z M344 187.0h10v7h-10z M260 196.7h10v7h-10z M274 196.7h10v7h-10z M288 196.7h10v7h-10z M302 196.7h10v7h-10z M316 196.7h10v7h-10z M330 196.7h10v7h-10z M344 196.7h10v7h-10z M260 206.4h10v7h-10z M274 206.4h10v7h-10z M288 206.4h10v7h-10z M302 206.4h10v7h-10z M316 206.4h10v7h-10z M330 206.4h10v7h-10z M344 206.4h10v7h-10z M260 216.1h10v7h-10z M274 216.1h10v7h-10z M288 216.1h10v7h-10z M302 216.1h10v7h-10z M316 216.1h10v7h-10z M330 216.1h10v7h-10z M344 216.1h10v7h-10z M260 225.8h10v7h-10z M274 225.8h10v7h-10z" fill="#263543"/>
 <text x="8" y="270" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start">Jul</text>
-<text x="107" y="269" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#a8b4c0" text-anchor="end">0</text>
+<text x="107" y="269" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#7ee2a8" text-anchor="end">1</text>
 <path d="M8 278h99" stroke="#344554"/>
-<path d="M36 286.0h10v7h-10z M50 286.0h10v7h-10z M64 286.0h10v7h-10z M78 286.0h10v7h-10z M92 286.0h10v7h-10z M8 295.7h10v7h-10z M22 295.7h10v7h-10z M36 295.7h10v7h-10z M50 295.7h10v7h-10z M64 295.7h10v7h-10z M78 295.7h10v7h-10z M92 295.7h10v7h-10z M8 305.4h10v7h-10z M22 305.4h10v7h-10z M36 305.4h10v7h-10z M50 305.4h10v7h-10z M64 305.4h10v7h-10z M78 305.4h10v7h-10z M92 305.4h10v7h-10z M8 315.1h10v7h-10z M22 315.1h10v7h-10z M36 315.1h10v7h-10z M50 315.1h10v7h-10z M64 315.1h10v7h-10z M78 315.1h10v7h-10z M92 315.1h10v7h-10z M8 324.8h10v7h-10z M22 324.8h10v7h-10z M36 324.8h10v7h-10z M50 324.8h10v7h-10z M64 324.8h10v7h-10z" fill="#263543"/>
+<rect x="22" y="324.8" width="10" height="7" rx="2" fill="#256341"><title>2026-07-28: 1</title></rect>
+<path d="M36 286.0h10v7h-10z M50 286.0h10v7h-10z M64 286.0h10v7h-10z M78 286.0h10v7h-10z M92 286.0h10v7h-10z M8 295.7h10v7h-10z M22 295.7h10v7h-10z M36 295.7h10v7h-10z M50 295.7h10v7h-10z M64 295.7h10v7h-10z M78 295.7h10v7h-10z M92 295.7h10v7h-10z M8 305.4h10v7h-10z M22 305.4h10v7h-10z M36 305.4h10v7h-10z M50 305.4h10v7h-10z M64 305.4h10v7h-10z M78 305.4h10v7h-10z M92 305.4h10v7h-10z M8 315.1h10v7h-10z M22 315.1h10v7h-10z M36 315.1h10v7h-10z M50 315.1h10v7h-10z M64 315.1h10v7h-10z M78 315.1h10v7h-10z M92 315.1h10v7h-10z M8 324.8h10v7h-10z M36 324.8h10v7h-10z M50 324.8h10v7h-10z M64 324.8h10v7h-10z" fill="#263543"/>
 <text x="134" y="270" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start">Aug</text>
-<text x="233" y="269" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#a8b4c0" text-anchor="end">0</text>
+<text x="233" y="269" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#7ee2a8" text-anchor="end">177</text>
 <path d="M134 278h99" stroke="#344554"/>
-<path d="M204 286.0h10v7h-10z M218 286.0h10v7h-10z M134 295.7h10v7h-10z M148 295.7h10v7h-10z M162 295.7h10v7h-10z M176 295.7h10v7h-10z M190 295.7h10v7h-10z M204 295.7h10v7h-10z M218 295.7h10v7h-10z M134 305.4h10v7h-10z M148 305.4h10v7h-10z M162 305.4h10v7h-10z M176 305.4h10v7h-10z M190 305.4h10v7h-10z M204 305.4h10v7h-10z M218 305.4h10v7h-10z M134 315.1h10v7h-10z M148 315.1h10v7h-10z M162 315.1h10v7h-10z M176 315.1h10v7h-10z M190 315.1h10v7h-10z M204 315.1h10v7h-10z M218 315.1h10v7h-10z M134 324.8h10v7h-10z M148 324.8h10v7h-10z M162 324.8h10v7h-10z M176 324.8h10v7h-10z M190 324.8h10v7h-10z M204 324.8h10v7h-10z M218 324.8h10v7h-10z M134 334.5h10v7h-10z" fill="#263543"/>
+<rect x="218" y="286.0" width="10" height="7" rx="2" fill="#256341"><title>2026-08-02: 2</title></rect>
+<rect x="134" y="295.7" width="10" height="7" rx="2" fill="#256341"><title>2026-08-03: 4</title></rect>
+<rect x="148" y="295.7" width="10" height="7" rx="2" fill="#256341"><title>2026-08-04: 7</title></rect>
+<rect x="148" y="305.4" width="10" height="7" rx="2" fill="#256341"><title>2026-08-11: 1</title></rect>
+<rect x="134" y="315.1" width="10" height="7" rx="2" fill="#256341"><title>2026-08-17: 1</title></rect>
+<rect x="148" y="315.1" width="10" height="7" rx="2" fill="#256341"><title>2026-08-18: 5</title></rect>
+<rect x="162" y="315.1" width="10" height="7" rx="2" fill="#256341"><title>2026-08-19: 1</title></rect>
+<rect x="190" y="315.1" width="10" height="7" rx="2" fill="#318751"><title>2026-08-21: 29</title></rect>
+<rect x="204" y="315.1" width="10" height="7" rx="2" fill="#318751"><title>2026-08-22: 42</title></rect>
+<rect x="218" y="315.1" width="10" height="7" rx="2" fill="#48b674"><title>2026-08-23: 49</title></rect>
+<rect x="134" y="324.8" width="10" height="7" rx="2" fill="#256341"><title>2026-08-24: 18</title></rect>
+<rect x="148" y="324.8" width="10" height="7" rx="2" fill="#256341"><title>2026-08-25: 5</title></rect>
+<rect x="162" y="324.8" width="10" height="7" rx="2" fill="#256341"><title>2026-08-26: 3</title></rect>
+<rect x="176" y="324.8" width="10" height="7" rx="2" fill="#256341"><title>2026-08-27: 7</title></rect>
+<rect x="190" y="324.8" width="10" height="7" rx="2" fill="#256341"><title>2026-08-28: 3</title></rect>
+<path d="M204 286.0h10v7h-10z M162 295.7h10v7h-10z M176 295.7h10v7h-10z M190 295.7h10v7h-10z M204 295.7h10v7h-10z M218 295.7h10v7h-10z M134 305.4h10v7h-10z M162 305.4h10v7h-10z M176 305.4h10v7h-10z M190 305.4h10v7h-10z M204 305.4h10v7h-10z M218 305.4h10v7h-10z M176 315.1h10v7h-10z M204 324.8h10v7h-10z M218 324.8h10v7h-10z M134 334.5h10v7h-10z" fill="#263543"/>
 <text x="260" y="270" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start">Sep</text>
-<text x="359" y="269" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#7ee2a8" text-anchor="end">31</text>
+<text x="359" y="269" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#7ee2a8" text-anchor="end">43</text>
 <path d="M260 278h99" stroke="#344554"/>
-<rect x="274" y="305.4" width="10" height="7" rx="2" fill="#48b674"><title>2026-09-15: 3</title></rect>
+<rect x="274" y="286.0" width="10" height="7" rx="2" fill="#256341"><title>2026-09-01: 3</title></rect>
+<rect x="344" y="286.0" width="10" height="7" rx="2" fill="#256341"><title>2026-09-06: 3</title></rect>
+<rect x="330" y="295.7" width="10" height="7" rx="2" fill="#256341"><title>2026-09-12: 3</title></rect>
+<rect x="274" y="305.4" width="10" height="7" rx="2" fill="#256341"><title>2026-09-15: 3</title></rect>
 <rect x="288" y="305.4" width="10" height="7" rx="2" fill="#256341"><title>2026-09-16: 1</title></rect>
 <rect x="302" y="305.4" width="10" height="7" rx="2" fill="#256341"><title>2026-09-17: 1</title></rect>
-<rect x="260" y="315.1" width="10" height="7" rx="2" fill="#7ee2a8"><title>2026-09-21: 5</title></rect>
-<rect x="274" y="315.1" width="10" height="7" rx="2" fill="#7ee2a8"><title>2026-09-22: 4</title></rect>
-<rect x="288" y="315.1" width="10" height="7" rx="2" fill="#7ee2a8"><title>2026-09-23: 13</title></rect>
-<rect x="316" y="315.1" width="10" height="7" rx="2" fill="#7ee2a8"><title>2026-09-25: 4</title></rect>
-<path d="M274 286.0h10v7h-10z M288 286.0h10v7h-10z M302 286.0h10v7h-10z M316 286.0h10v7h-10z M330 286.0h10v7h-10z M344 286.0h10v7h-10z M260 295.7h10v7h-10z M274 295.7h10v7h-10z M288 295.7h10v7h-10z M302 295.7h10v7h-10z M316 295.7h10v7h-10z M330 295.7h10v7h-10z M344 295.7h10v7h-10z M260 305.4h10v7h-10z M316 305.4h10v7h-10z M330 305.4h10v7h-10z M344 305.4h10v7h-10z M302 315.1h10v7h-10z M330 315.1h10v7h-10z M344 315.1h10v7h-10z M260 324.8h10v7h-10z M274 324.8h10v7h-10z M288 324.8h10v7h-10z" fill="#263543"/>
+<rect x="260" y="315.1" width="10" height="7" rx="2" fill="#256341"><title>2026-09-21: 5</title></rect>
+<rect x="274" y="315.1" width="10" height="7" rx="2" fill="#256341"><title>2026-09-22: 4</title></rect>
+<rect x="288" y="315.1" width="10" height="7" rx="2" fill="#256341"><title>2026-09-23: 13</title></rect>
+<rect x="316" y="315.1" width="10" height="7" rx="2" fill="#256341"><title>2026-09-25: 4</title></rect>
+<rect x="274" y="324.8" width="10" height="7" rx="2" fill="#256341"><title>2026-09-29: 3</title></rect>
+<path d="M288 286.0h10v7h-10z M302 286.0h10v7h-10z M316 286.0h10v7h-10z M330 286.0h10v7h-10z M260 295.7h10v7h-10z M274 295.7h10v7h-10z M288 295.7h10v7h-10z M302 295.7h10v7h-10z M316 295.7h10v7h-10z M344 295.7h10v7h-10z M260 305.4h10v7h-10z M316 305.4h10v7h-10z M330 305.4h10v7h-10z M344 305.4h10v7h-10z M302 315.1h10v7h-10z M330 315.1h10v7h-10z M344 315.1h10v7h-10z M260 324.8h10v7h-10z M288 324.8h10v7h-10z" fill="#263543"/>
 <text x="8" y="369" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start">Oct</text>
-<text x="107" y="368" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#a8b4c0" text-anchor="end">0</text>
+<text x="107" y="368" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#7ee2a8" text-anchor="end">3</text>
 <path d="M8 377h99" stroke="#344554"/>
-<path d="M50 385.0h10v7h-10z M64 385.0h10v7h-10z M78 385.0h10v7h-10z M92 385.0h10v7h-10z M8 394.7h10v7h-10z M22 394.7h10v7h-10z M36 394.7h10v7h-10z M50 394.7h10v7h-10z M64 394.7h10v7h-10z M78 394.7h10v7h-10z M92 394.7h10v7h-10z M8 404.4h10v7h-10z M22 404.4h10v7h-10z M36 404.4h10v7h-10z M50 404.4h10v7h-10z M64 404.4h10v7h-10z M78 404.4h10v7h-10z M92 404.4h10v7h-10z M8 414.1h10v7h-10z M22 414.1h10v7h-10z M36 414.1h10v7h-10z M50 414.1h10v7h-10z M64 414.1h10v7h-10z M78 414.1h10v7h-10z M92 414.1h10v7h-10z M8 423.8h10v7h-10z M22 423.8h10v7h-10z M36 423.8h10v7h-10z M50 423.8h10v7h-10z M64 423.8h10v7h-10z M78 423.8h10v7h-10z" fill="#263543"/>
+<rect x="8" y="404.4" width="10" height="7" rx="2" fill="#256341"><title>2026-10-12: 3</title></rect>
+<path d="M50 385.0h10v7h-10z M64 385.0h10v7h-10z M78 385.0h10v7h-10z M92 385.0h10v7h-10z M8 394.7h10v7h-10z M22 394.7h10v7h-10z M36 394.7h10v7h-10z M50 394.7h10v7h-10z M64 394.7h10v7h-10z M78 394.7h10v7h-10z M92 394.7h10v7h-10z M22 404.4h10v7h-10z M36 404.4h10v7h-10z M50 404.4h10v7h-10z M64 404.4h10v7h-10z M78 404.4h10v7h-10z M92 404.4h10v7h-10z M8 414.1h10v7h-10z M22 414.1h10v7h-10z M36 414.1h10v7h-10z M50 414.1h10v7h-10z M64 414.1h10v7h-10z M78 414.1h10v7h-10z M92 414.1h10v7h-10z M8 423.8h10v7h-10z M22 423.8h10v7h-10z M36 423.8h10v7h-10z M50 423.8h10v7h-10z M64 423.8h10v7h-10z M78 423.8h10v7h-10z" fill="#263543"/>
 <text x="134" y="369" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start">Nov</text>
-<text x="233" y="368" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="400" fill="#a8b4c0" text-anchor="end">0</text>
+<text x="233" y="368" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#7ee2a8" text-anchor="end">8</text>
 <path d="M134 377h99" stroke="#344554"/>
-<path d="M218 385.0h10v7h-10z M134 394.7h10v7h-10z M148 394.7h10v7h-10z M162 394.7h10v7h-10z M176 394.7h10v7h-10z M190 394.7h10v7h-10z M204 394.7h10v7h-10z M218 394.7h10v7h-10z M134 404.4h10v7h-10z M148 404.4h10v7h-10z M162 404.4h10v7h-10z M176 404.4h10v7h-10z M190 404.4h10v7h-10z M204 404.4h10v7h-10z M218 404.4h10v7h-10z M134 414.1h10v7h-10z M148 414.1h10v7h-10z M162 414.1h10v7h-10z M176 414.1h10v7h-10z M190 414.1h10v7h-10z M204 414.1h10v7h-10z M218 414.1h10v7h-10z M134 423.8h10v7h-10z M148 423.8h10v7h-10z M162 423.8h10v7h-10z M176 423.8h10v7h-10z M190 423.8h10v7h-10z M204 423.8h10v7h-10z M218 423.8h10v7h-10z M134 433.5h10v7h-10z" fill="#263543"/>
+<rect x="204" y="404.4" width="10" height="7" rx="2" fill="#256341"><title>2026-11-14: 1</title></rect>
+<rect x="204" y="414.1" width="10" height="7" rx="2" fill="#256341"><title>2026-11-21: 1</title></rect>
+<rect x="134" y="423.8" width="10" height="7" rx="2" fill="#256341"><title>2026-11-23: 3</title></rect>
+<rect x="162" y="423.8" width="10" height="7" rx="2" fill="#256341"><title>2026-11-25: 3</title></rect>
+<path d="M218 385.0h10v7h-10z M134 394.7h10v7h-10z M148 394.7h10v7h-10z M162 394.7h10v7h-10z M176 394.7h10v7h-10z M190 394.7h10v7h-10z M204 394.7h10v7h-10z M218 394.7h10v7h-10z M134 404.4h10v7h-10z M148 404.4h10v7h-10z M162 404.4h10v7h-10z M176 404.4h10v7h-10z M190 404.4h10v7h-10z M218 404.4h10v7h-10z M134 414.1h10v7h-10z M148 414.1h10v7h-10z M162 414.1h10v7h-10z M176 414.1h10v7h-10z M190 414.1h10v7h-10z M218 414.1h10v7h-10z M148 423.8h10v7h-10z M176 423.8h10v7h-10z M190 423.8h10v7h-10z M204 423.8h10v7h-10z M218 423.8h10v7h-10z M134 433.5h10v7h-10z" fill="#263543"/>
 <text x="260" y="369" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#e6edf3" text-anchor="start">Dec</text>
-<text x="359" y="368" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#7ee2a8" text-anchor="end">25</text>
+<text x="359" y="368" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="700" fill="#7ee2a8" text-anchor="end">121</text>
 <path d="M260 377h99" stroke="#344554"/>
-<rect x="316" y="404.4" width="10" height="7" rx="2" fill="#7ee2a8"><title>2026-12-18: 25</title></rect>
-<path d="M274 385.0h10v7h-10z M288 385.0h10v7h-10z M302 385.0h10v7h-10z M316 385.0h10v7h-10z M330 385.0h10v7h-10z M344 385.0h10v7h-10z M260 394.7h10v7h-10z M274 394.7h10v7h-10z M288 394.7h10v7h-10z M302 394.7h10v7h-10z M316 394.7h10v7h-10z M330 394.7h10v7h-10z M344 394.7h10v7h-10z M260 404.4h10v7h-10z M274 404.4h10v7h-10z M288 404.4h10v7h-10z M302 404.4h10v7h-10z" fill="#263543"/>
+<rect x="288" y="385.0" width="10" height="7" rx="2" fill="#256341"><title>2026-12-02: 2</title></rect>
+<rect x="302" y="385.0" width="10" height="7" rx="2" fill="#256341"><title>2026-12-03: 3</title></rect>
+<rect x="330" y="385.0" width="10" height="7" rx="2" fill="#256341"><title>2026-12-05: 6</title></rect>
+<rect x="260" y="394.7" width="10" height="7" rx="2" fill="#256341"><title>2026-12-07: 3</title></rect>
+<rect x="288" y="394.7" width="10" height="7" rx="2" fill="#256341"><title>2026-12-09: 1</title></rect>
+<rect x="274" y="404.4" width="10" height="7" rx="2" fill="#256341"><title>2026-12-15: 6</title></rect>
+<rect x="316" y="404.4" width="10" height="7" rx="2" fill="#7ee2a8"><title>2026-12-18: 85</title></rect>
+<rect x="330" y="404.4" width="10" height="7" rx="2" fill="#256341"><title>2026-12-19: 15</title></rect>
+<path d="M274 385.0h10v7h-10z M316 385.0h10v7h-10z M344 385.0h10v7h-10z M274 394.7h10v7h-10z M302 394.7h10v7h-10z M316 394.7h10v7h-10z M330 394.7h10v7h-10z M344 394.7h10v7h-10z M260 404.4h10v7h-10z M288 404.4h10v7h-10z M302 404.4h10v7h-10z" fill="#263543"/>
 </svg>
