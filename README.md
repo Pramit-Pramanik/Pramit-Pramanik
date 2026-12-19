@@ -22,7 +22,7 @@ Each square represents a day, and the number next to each month is its total. [L
 | [Split Table](https://github.com/Pramit-Pramanik/split-table) | Splits shared expenses by item and calculates repayments in exact paise. | [Try it](https://pramit-pramanik.github.io/split-table/) |
 | [Scene Bench](https://github.com/Pramit-Pramanik/scene-bench-studio) | A browser-based 3D modeller and room planner with measured furniture layouts. | [Try it](https://pramit-pramanik.github.io/scene-bench-studio/?view=room) |
 | [MandiQ / Farmer Portal](https://github.com/Pramit-Pramanik/Farmer_Portal) | Team prototype for organizing queues at agricultural markets. | |
-| [Flight Reservation Management](https://github.com/Pramit-Pramanik/Flight-Reservation-Management) | A Python and MySQL project for managing flight reservations. | |
+| [Flight Desk](https://github.com/Pramit-Pramanik/Flight-Reservation-Management) | Compares group fares and lets visitors try editing sample flight inventory. | [Try it](https://pramit-pramanik.github.io/Flight-Reservation-Management/) |
 
 *Many more to come.*
 
