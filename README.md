@@ -10,6 +10,8 @@ I’m an engineering student who builds practical software projects.
 
 ### Selected work
 
+**[Tulip.exe](https://github.com/Pramit-Pramanik/tulip-ascii)** — A procedural ASCII tulip that grows and blooms in the terminal. Play it live or export the animation as an MP4 or GIF.
+
 **[Split Table](https://github.com/Pramit-Pramanik/split-table)** — Splits shared expenses by item and calculates repayments in exact paise. [Demo](https://pramit-pramanik.github.io/split-table/)
 
 **[Scene Bench](https://github.com/Pramit-Pramanik/scene-bench-studio)** — A browser-based 3D modeller and room planner with measured furniture layouts. [Demo](https://pramit-pramanik.github.io/scene-bench-studio/?view=room)
